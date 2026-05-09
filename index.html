@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Agricultural Information Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+<div class="container">
+<a class="navbar-brand" href="#">Agri Hub</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#guides">Guides</a></li>
+<li class="nav-item"><a class="nav-link" href="#crops">Crops</a></li>
+<li class="nav-item"><a class="nav-link" href="#pest">Pest</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<section class="bg-light py-5" id="home">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Text -->
+      <div class="col-md-6">
+        <h1 class="fw-bold">Agricultural Information Hub</h1>
+        <p class="mt-3">
+          The Agricultural Information Hub is a comprehensive platform designed to support farmers 
+          and agriculture enthusiasts with reliable and up-to-date information. It provides detailed 
+          farming guides, crop information, and effective pest control strategies to improve productivity 
+          and sustainability in agriculture.
+        </p>
+
+        <p>
+          Our goal is to empower farmers with knowledge, helping them make better decisions, increase 
+          crop yield, and adopt modern agricultural practices for a better future.
+        </p>
+
+        <a href="#guides" class="btn btn-success mt-3">Get Started</a>
+      </div>
+
+      <!-- Image -->
+      <div class="col-md-6">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef" class="img-fluid rounded">
+      </div>
+
+    </div>
+  </div>
+</section>
+  <section class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-4">Our Key Features</h2>
+    <p class="mb-5">Explore essential resources for modern agriculture</p>
+
+    <div class="row g-4">
+
+      <!-- Farming Guides -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow">
+          <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9" class="card-img-top">
+          <div class="card-body">
+            <h4 class="card-title">Farming Guides</h4>
+            <p class="card-text">
+              Step-by-step guides covering modern farming techniques, seasonal methods, 
+              and best agricultural practices.
+            </p>
+            <a href="#guides" class="btn btn-success">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Crop Details -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" class="card-img-top">
+          <div class="card-body">
+            <h4 class="card-title">Crop Details</h4>
+            <p class="card-text">
+              Detailed information on crops including soil, cultivation, nutrition, 
+              and harvesting techniques.
+            </p>
+            <a href="#crops" class="btn btn-success">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pest Control -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow">
+          <img src="src/img/img/past control.jpg" class="card-img-top">
+          <div class="card-body">
+            <h4 class="card-title">Pest Control</h4>
+            <p class="card-text">
+              Learn biological, organic, and chemical pest control strategies 
+              to protect your crops effectively.
+            </p>
+            <a href="#pest" class="btn btn-success">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<div class="container section-box">
+    <h2>🌾 Farming Guides Section</h2>
+
+    <!-- Crop Type -->
+    <div class="mb-3">
+        <label>Crop Type</label>
+        <select class="form-select" id="cropSelect" onchange="updateSeason()">
+            <option value="">Select Crop</option>
+            <option value="rice">Rice</option>
+            <option value="wheat">Wheat</option>
+            <option value="vegetables">Vegetables</option>
+        </select>
+    </div>
+
+    <!-- Season -->
+    <div class="mb-3">
+        <label>Season</label>
+        <select class="form-select" id="seasonSelect" onchange="updateMethod()">
+            <option value="">Select Season</option>
+        </select>
+    </div>
+
+    <!-- Farming Method -->
+    <div class="mb-3">
+        <label>Farming Method</label>
+        <select class="form-select" id="methodSelect" onchange="showGuide()">
+            <option value="">Select Method</option>
+        </select>
+    </div>
+
+    <!-- Result -->
+    <div id="guideBox" class="result-box" style="display:none;"></div>
+</div>
+
+<!-- Crop Section (Updated with Real Images) -->
+<section id="crops" class="bg-light p-5">
+<div class="container">
+<h2 class="text-center mb-4">Crop Details</h2>
+
+<div class="row">
+
+<!-- Rice -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1586201375761-83865001e31c" class="card-img-top">
+<div class="card-body">
+<h5>Rice (Grain)</h5>
+<p>Soil: Clay<br>Harvest: 4 months<br>Nutrition: Carbohydrate<br>Use: Main food</p>
+</div>
+</div>
+</div>
+
+<!-- Mango -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba" class="card-img-top">
+<div class="card-body">
+<h5>Mango (Fruit)</h5>
+<p>Soil: Loamy<br>Harvest: Summer<br>Nutrition: Vitamin A & C<br>Use: Fresh fruit</p>
+</div>
+</div>
+</div>
+
+<!-- Spinach -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb" class="card-img-top">
+<div class="card-body">
+<h5>Spinach (Vegetable)</h5>
+<p>Soil: Moist<br>Harvest: 30 days<br>Nutrition: Iron<br>Use: Cooking</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Pest Control -->
+<section id="pest" class="p-5">
+<div class="container">
+<h2 class="text-center mb-4">Pest Control Strategies</h2>
+
+<h5>Biological Control</h5>
+<p>Use natural predators to control pests.</p>
+
+<h5>Organic Control</h5>
+<p>Neem oil and organic pesticides.</p>
+
+<h5>Chemical Control</h5>
+<p>Use pesticides carefully.</p>
+
+<h5>Monitoring & Detection</h5>
+<p>Check crops regularly for early detection.</p>
+
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="bg-light p-5">
+<div class="container">
+<h2 class="text-center mb-4">Contact Us</h2>
+
+<form onsubmit="return validateForm()">
+<input type="text" id="name" class="form-control mb-3" placeholder="Name">
+<input type="email" id="email" class="form-control mb-3" placeholder="Email">
+<textarea id="msg" class="form-control mb-3" placeholder="Message"></textarea>
+<input type="file" class="form-control mb-3">
+
+<button class="btn btn-success w-100">Submit</button>
+</form>
+
+<p class="mt-3 text-center">
+Contact Agricultural Expert: agrihelp@gmail.com
+</p>
+
+</div>
+</section>
+
+<footer class="bg-success text-white text-center p-3">
+<p>© 2026 Agri Hub Developed By Al-Amin</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
